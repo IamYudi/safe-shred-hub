@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Progression | Safe Shred Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🛡️ Safe Shred Hub</h1>
+            <p class="tagline">Ride Smart. Stay Safe. Share Knowledge.</p>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="safety.html">Safety Tips</a>
+                <a href="gear.html">Gear Gallery</a>
+                <a href="training.html" class="active">Training</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- LEVEL SELECTOR -->
+        <section class="level-selector">
+            <h2>🎯 Choose Your Level</h2>
+            <p>Select your skill level to see appropriate training programs.</p>
+            <div class="level-buttons">
+                <button class="level-btn beginner" onclick="showLevel('beginner')">🌱 Beginner</button>
+                <button class="level-btn intermediate" onclick="showLevel('intermediate')">🌿 Intermediate</button>
+                <button class="level-btn advanced" onclick="showLevel('advanced')">🌳 Advanced</button>
+                <button class="level-btn all" onclick="showLevel('all')">📋 View All</button>
+            </div>
+        </section>
+
+        <!-- BEGINNER SECTION -->
+        <section class="training-section beginner" id="beginner">
+            <div class="section-header">
+                <span class="section-icon">🌱</span>
+                <h3>Beginner Training Programs</h3>
+                <p class="section-desc">Foundation skills for complete beginners. Focus on safety and basics.</p>
+            </div>
+
+            <!-- WATER - BEGINNER -->
+            <div class="element-training water">
+                <div class="element-training-header">
+                    <span class="element-icon">🌊</span>
+                    <h4>Water Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="surfing">
+                        <div class="training-icon">🏄</div>
+                        <h5>Surfing</h5>
+                        <p class="time-period">⏱️ 4-6 Weeks</p>
+                        <div class="popup-content">
+                            <h6>Week 1-2: Ocean Familiarity</h6>
+                            <ul>
+                                <li>Swimming in waves</li>
+                                <li>Reading wave patterns</li>
+                                <li>Beach safety awareness</li>
+                            </ul>
+                            <h6>Week 3-4: Board Basics</h6>
+                            <ul>
+                                <li>Pop-up technique on land</li>
+                                <li>Paddling fundamentals</li>
+                                <li>White water practice</li>
+                            </ul>
+                            <h6>Week 5-6: First Waves</h6>
+                            <ul>
+                                <li>Catching small waves</li>
+                                <li>Standing up consistently</li>
+                                <li>Falling safely</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Foam board, leash, wetsuit</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="kayaking">
+                        <div class="training-icon">🚣</div>
+                        <h5>Kayaking</h5>
+                        <p class="time-period">⏱️ 3-4 Weeks</p>
+                        <div class="popup-content">
+                            <h6>Week 1: Water Safety</h6>
+                            <ul>
+                                <li>PFD fitting</li>
+                                <li>Capsize recovery</li>
+                                <li>Basic swimming with gear</li>
+                            </ul>
+                            <h6>Week 2-3: Paddling</h6>
+                            <ul>
+                                <li>Forward/backward strokes</li>
+                                <li>Turning techniques</li>
+                                <li>Balance drills</li>
+                            </ul>
+                            <h6>Week 4: Open Water</h6>
+                            <ul>
+                                <li>Calm water navigation</li>
+                                <li>Weather reading</li>
+                                <li>Emergency signals</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Kayak, PFD, paddle, spray skirt</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="sup">
+                        <div class="training-icon">🛶</div>
+                        <h5>Stand-Up Paddleboarding</h5>
+                        <p class="time-period">⏱️ 2-3 Weeks</p>
+                        <div class="popup-content">
+                            <h6>Week 1: Balance</h6>
+                            <ul>
+                                <li>Kneeling on board</li>
+                                <li>Basic paddling</li>
+                                <li>Falling & recovery</li>
+                            </ul>
+                            <h6>Week 2: Standing</h6>
+                            <ul>
+                                <li>Standing technique</li>
+                                <li>Turning & stopping</li>
+                                <li>Wind awareness</li>
+                            </ul>
+                            <h6>Week 3: Distance</h6>
+                            <ul>
+                                <li>Longer paddles</li>
+                                <li>Wave riding intro</li>
+                                <li>Safety protocols</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> SUP board, paddle, leash, PFD</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="swimming">
+                        <div class="training-icon">🏊</div>
+                        <h5>Open Water Swimming</h5>
+                        <p class="time-period">⏱️ 4-8 Weeks</p>
+                        <div class="popup-content">
+                            <h6>Week 1-2: Pool Basics</h6>
+                            <ul>
+                                <li>Breathing technique</li>
+                                <li>Stroke fundamentals</li>
+                                <li>Endurance building</li>
+                            </ul>
+                            <h6>Week 3-5: Open Water</h6>
+                            <ul>
+                                <li>Sighting technique</li>
+                                <li>Cold water adaptation</li>
+                                <li>Current awareness</li>
+                            </ul>
+                            <h6>Week 6-8: Distance</h6>
+                            <ul>
+                                <li>Long distance swimming</li>
+                                <li>Navigation skills</li>
+                                <li>Emergency protocols</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Goggles, swim cap, wetsuit, swim buoy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SNOW - BEGINNER -->
+            <div class="element-training snow">
+                <div class="element-training-header">
+                    <span class="element-icon">🏔️</span>
+                    <h4>Snow Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="snowboarding">
+                        <div class="training-icon">🏂</div>
+                        <h5>Snowboarding</h5>
+                        <p class="time-period">⏱️ 5-7 Days</p>
+                        <div class="popup-content">
+                            <h6>Day 1-2: Basics</h6>
+                            <ul>
+                                <li>Stance (regular/goofy)</li>
+                                <li>Strapping in/out</li>
+                                <li>Sliding on flat ground</li>
+                            </ul>
+                            <h6>Day 3-4: First Turns</h6>
+                            <ul>
+                                <li>Heelside turns</li>
+                                <li>Toeside turns</li>
+                                <li>Speed control</li>
+                            </ul>
+                            <h6>Day 5-7: Green Runs</h6>
+                            <ul>
+                                <li>Linked turns</li>
+                                <li>Chairlift usage</li>
+                                <li>Mountain safety</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Snowboard, bindings, boots, helmet</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="skiing">
+                        <div class="training-icon">🎿</div>
+                        <h5>Skiing</h5>
+                        <p class="time-period">⏱️ 5-7 Days</p>
+                        <div class="popup-content">
+                            <h6>Day 1-2: Fundamentals</h6>
+                            <ul>
+                                <li>Equipment fitting</li>
+                                <li>Wedging (pizza)</li>
+                                <li>Basic stopping</li>
+                            </ul>
+                            <h6>Day 3-4: Turning</h6>
+                            <ul>
+                                <li>Parallel turns intro</li>
+                                <li>Weight shifting</li>
+                                <li>Pole usage</li>
+                            </ul>
+                            <h6>Day 5-7: Blue Runs</h6>
+                            <ul>
+                                <li>Confident turns</li>
+                                <li>Variable terrain</li>
+                                <li>Lift etiquette</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Skis, boots, poles, helmet</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="iceskating">
+                        <div class="training-icon">⛸️</div>
+                        <h5>Ice Skating</h5>
+                        <p class="time-period">⏱️ 3-4 Weeks</p>
+                        <div class="popup-content">
+                            <h6>Week 1: Balance</h6>
+                            <ul>
+                                <li>Standing on ice</li>
+                                <li>Basic gliding</li>
+                                <li>Falling safely</li>
+                            </ul>
+                            <h6>Week 2-3: Movement</h6>
+                            <ul>
+                                <li>Forward skating</li>
+                                <li>Stopping techniques</li>
+                                <li>Turning basics</li>
+                            </ul>
+                            <h6>Week 4: Confidence</h6>
+                            <ul>
+                                <li>Backward skating intro</li>
+                                <li>Crossovers intro</li>
+                                <li>Ice awareness</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Skates, helmet, knee pads</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="sledding">
+                        <div class="training-icon">🛷</div>
+                        <h5>Sledding</h5>
+                        <p class="time-period">⏱️ 1-2 Days</p>
+                        <div class="popup-content">
+                            <h6>Day 1: Safety</h6>
+                            <ul>
+                                <li>Hill selection</li>
+                                <li>Path clearing</li>
+                                <li>Safe positioning</li>
+                            </ul>
+                            <h6>Day 2: Control</h6>
+                            <ul>
+                                <li>Steering techniques</li>
+                                <li>Braking methods</li>
+                                <li>Group safety</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Sled, helmet, warm layers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LAND - BEGINNER -->
+            <div class="element-training land">
+                <div class="element-training-header">
+                    <span class="element-icon">🛼</span>
+                    <h4>Land Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="skateboarding">
+                        <div class="training-icon">🛹</div>
+                        <h5>Skateboarding</h5>
+                        <p class="time-period">⏱️ 4-6 Weeks</p>
+                        <div class="popup-content">
+                            <h6>Week 1-2: Stance</h6>
+                            <ul>
+                                <li>Pushing technique</li>
+                                <li>Foot positioning</li>
+                                <li>Basic balance</li>
+                            </ul>
+                            <h6>Week 3-4: Turning</h6>
+                            <ul>
+                                <li>Carving</li>
+                                <li>Stopping methods</li>
+                                <li>Small obstacles</li>
+                            </ul>
+                            <h6>Week 5-6: First Tricks</h6>
+                            <ul>
+                                <li>Ollie introduction</li>
+                                <li>Manual basics</li>
+                                <li>Ramp introduction</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Skateboard, helmet, pads</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="longboarding">
+                        <div class="training-icon">🛹</div>
+                        <h5>Longboarding</h5>
+                        <p class="time-period">⏱️ 3-4 Weeks</p>
+                        <div class="popup-content">
+                            <h6>Week 1: Cruising</h6>
+                            <ul>
+                                <li>Pushing efficiency</li>
+                                <li>Foot braking</li>
+                                <li>Carving basics</li>
+                            </ul>
+                            <h6>Week 2-3: Control</h6>
+                            <ul>
+                                <li>Speed management</li>
+                                <li>Turning techniques</li>
+                                <li>Hill basics</li>
+                            </ul>
+                            <h6>Week 4: Sliding Intro</h6>
+                            <ul>
+                                <li>Glove usage</li>
+                                <li>Basic slides</li>
+                                <li>Safety protocols</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Longboard, slide gloves, helmet</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="mtb">
+                        <div class="training-icon">🚵</div>
+                        <h5>Mountain Biking</h5>
+                        <p class="time-period">⏱️ 4-6 Weeks</p>
+                        <div class="popup-content">
+                            <h6>Week 1-2: Basics</h6>
+                            <ul>
+                                <li>Bike fitting</li>
+                                <li>Gear shifting</li>
+                                <li>Brake control</li>
+                            </ul>
+                            <h6>Week 3-4: Trails</h6>
+                            <ul>
+                                <li>Body positioning</li>
+                                <li>Obstacle navigation</li>
+                                <li>Trail etiquette</li>
+                            </ul>
+                            <h6>Week 5-6: Technical</h6>
+                            <ul>
+                                <li>Rock gardens</li>
+                                <li>Root sections</li>
+                                <li>Basic drops</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> MTB, helmet, gloves, pads</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="rollerblading">
+                        <div class="training-icon">🛼</div>
+                        <h5>Rollerblading</h5>
+                        <p class="time-period">⏱️ 3-4 Weeks</p>
+                        <div class="popup-content">
+                            <h6>Week 1: Balance</h6>
+                            <ul>
+                                <li>Standing still</li>
+                                <li>Basic stride</li>
+                                <li>Stopping (heel brake)</li>
+                            </ul>
+                            <h6>Week 2-3: Movement</h6>
+                            <ul>
+                                <li>Smooth gliding</li>
+                                <li>Turning techniques</li>
+                                <li>Speed control</li>
+                            </ul>
+                            <h6>Week 4: Skills</h6>
+                            <ul>
+                                <li>Crossovers</li>
+                                <li>Backward skating</li>
+                                <li>Small jumps</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Inline skates, helmet, pads</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AIR - BEGINNER -->
+            <div class="element-training air">
+                <div class="element-training-header">
+                    <span class="element-icon">🪂</span>
+                    <h4>Air Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="paragliding">
+                        <div class="training-icon">🪂</div>
+                        <h5>Paragliding</h5>
+                        <p class="time-period">⏱️ 10-15 Days</p>
+                        <div class="popup-content">
+                            <h6>Day 1-3: Ground Handling</h6>
+                            <ul>
+                                <li>Wing control</li>
+                                <li>Kiting practice</li>
+                                <li>Weather reading</li>
+                            </ul>
+                            <h6>Day 4-7: Slope Flights</h6>
+                            <ul>
+                                <li>Takeoff technique</li>
+                                <li>Basic turns</li>
+                                <li>Landing approach</li>
+                            </ul>
+                            <h6>Day 8-15: Solo Prep</h6>
+                            <ul>
+                                <li>Airspace rules</li>
+                                <li>Emergency procedures</li>
+                                <li>First solo flight</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Wing, harness, helmet, reserve</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="ziplining">
+                        <div class="training-icon">🪂</div>
+                        <h5>Zip-lining</h5>
+                        <p class="time-period">⏱️ 1-2 Days</p>
+                        <div class="popup-content">
+                            <h6>Day 1: Safety</h6>
+                            <ul>
+                                <li>Harness fitting</li>
+                                <li>Brake techniques</li>
+                                <li>Platform safety</li>
+                            </ul>
+                            <h6>Day 2: Practice</h6>
+                            <ul>
+                                <li>Short lines</li>
+                                <li>Speed control</li>
+                                <li>Landing techniques</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Harness, helmet, gloves</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="hanggliding">
+                        <div class="training-icon">🪁</div>
+                        <h5>Hang Gliding</h5>
+                        <p class="time-period">⏱️ 10-15 Days</p>
+                        <div class="popup-content">
+                            <h6>Day 1-5: Ground School</h6>
+                            <ul>
+                                <li>Glider assembly</li>
+                                <li>Control bar usage</li>
+                                <li>Weather theory</li>
+                            </ul>
+                            <h6>Day 6-10: Training Flights</h6>
+                            <ul>
+                                <li>Slope soaring</li>
+                                <li>Weight shift control</li>
+                                <li>Landing patterns</li>
+                            </ul>
+                            <h6>Day 11-15: Solo</h6>
+                            <ul>
+                                <li>Navigation basics</li>
+                                <li>Thermal awareness</li>
+                                <li>First solo</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Glider, harness, helmet, variometer</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="kiting">
+                        <div class="training-icon">🪁</div>
+                        <h5>Kite Buggying</h5>
+                        <p class="time-period">⏱️ 5-7 Days</p>
+                        <div class="popup-content">
+                            <h6>Day 1-2: Kite Control</h6>
+                            <ul>
+                                <li>Kite setup</li>
+                                <li>Wind window</li>
+                                <li>Safety systems</li>
+                            </ul>
+                            <h6>Day 3-5: Buggy Basics</h6>
+                            <ul>
+                                <li>Steering</li>
+                                <li>Speed control</li>
+                                <li>Turning techniques</li>
+                            </ul>
+                            <h6>Day 6-7: Combined</h6>
+                            <ul>
+                                <li>Kite + buggy</li>
+                                <li>Open space practice</li>
+                                <li>Emergency stops</li>
+                            </ul>
+                            <p class="equipment-note"><strong>Equipment:</strong> Kite, buggy, helmet, gloves</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERMEDIATE SECTION -->
+        <section class="training-section intermediate" id="intermediate" style="display: none;">
+            <div class="section-header">
+                <span class="section-icon">🌿</span>
+                <h3>Intermediate Training Programs</h3>
+                <p class="section-desc">Build on fundamentals. Learn tricks and handle varied conditions.</p>
+            </div>
+
+            <!-- WATER - INTERMEDIATE -->
+            <div class="element-training water">
+                <div class="element-training-header">
+                    <span class="element-icon">🌊</span>
+                    <h4>Water Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="surfing">
+                        <div class="training-icon">🏄</div>
+                        <h5>Surfing</h5>
+                        <p class="time-period">⏱️ 3-6 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1-2: Wave Selection</h6>
+                            <ul>
+                                <li>Reading sets</li>
+                                <li>Positioning in lineup</li>
+                                <li>Dropping in safely</li>
+                            </ul>
+                            <h6>Month 3-4: Basic Turns</h6>
+                            <ul>
+                                <li>Bottom turns</li>
+                                <li>Top turns</li>
+                                <li>Cutbacks introduction</li>
+                            </ul>
+                            <h6>Month 5-6: Variety</h6>
+                            <ul>
+                                <li>Different board types</li>
+                                <li>Various wave conditions</li>
+                                <li>Basic nose riding</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Bottom turn, Top turn, Cutback, Floater</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Performance shortboard, leg rope</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="kitesurfing">
+                        <div class="training-icon">🪁</div>
+                        <h5>Kitesurfing</h5>
+                        <p class="time-period">⏱️ 2-4 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1: Water Start</h6>
+                            <ul>
+                                <li>Consistent water starts</li>
+                                <li>Upwind riding</li>
+                                <li>Self-rescue</li>
+                            </ul>
+                            <h6>Month 2-3: Control</h6>
+                            <ul>
+                                <li>Edge control</li>
+                                <li>Basic jumps</li>
+                                <li>Transition turns</li>
+                            </ul>
+                            <h6>Month 4: Progression</h6>
+                            <ul>
+                                <li>Kiteloops intro</li>
+                                <li>Wave riding</li>
+                                <li>Freestyle basics</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Jump, Kiteloop, Board off, Wave ride</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Twin tip, control bar, harness</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="wakeboarding">
+                        <div class="training-icon">🚤</div>
+                        <h5>Wakeboarding</h5>
+                        <p class="time-period">⏱️ 2-3 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1: Edge Control</h6>
+                            <ul>
+                                <li>Consistent starts</li>
+                                <li>Crossing wake</li>
+                                <li>Speed control</li>
+                            </ul>
+                            <h6>Month 2: First Tricks</h6>
+                            <ul>
+                                <li>Ollies</li>
+                                <li>180s</li>
+                                <li>Surface spins</li>
+                            </ul>
+                            <h6>Month 3: Air</h6>
+                            <ul>
+                                <li>Wake jumps</li>
+                                <li>Grab introduction</li>
+                                <li>Landing consistency</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Ollie, 180, Wake jump, Indy grab</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Wakeboard, bindings, life vest</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="diving">
+                        <div class="training-icon">🏊‍♂️</div>
+                        <h5>Scuba Diving</h5>
+                        <p class="time-period">⏱️ 2-3 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1: Open Water</h6>
+                            <ul>
+                                <li>Buoyancy control</li>
+                                <li>Underwater navigation</li>
+                                <li>Emergency skills</li>
+                            </ul>
+                            <h6>Month 2: Advanced</h6>
+                            <ul>
+                                <li>Deep diving (18-30m)</li>
+                                <li>Night diving</li>
+                                <li>Wreck diving intro</li>
+                            </ul>
+                            <h6>Month 3: Specialization</h6>
+                            <ul>
+                                <li>Underwater photography</li>
+                                <li>Search & recovery</li>
+                                <li>Dry suit diving</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Perfect buoyancy, Navigation, Night dive</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Full scuba gear, dive computer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SNOW - INTERMEDIATE -->
+            <div class="element-training snow">
+                <div class="element-training-header">
+                    <span class="element-icon">🏔️</span>
+                    <h4>Snow Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="snowboarding">
+                        <div class="training-icon">🏂</div>
+                        <h5>Snowboarding</h5>
+                        <p class="time-period">⏱️ 2-4 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1: Carving</h6>
+                            <ul>
+                                <li>Edge-to-edge transitions</li>
+                                <li>Speed control</li>
+                                <li>Variable terrain</li>
+                            </ul>
+                            <h6>Month 2: Park Intro</h6>
+                            <ul>
+                                <li>Box slides</li>
+                                <li>Small jumps</li>
+                                <li>Rail basics</li>
+                            </ul>
+                            <h6>Month 3-4: Tricks</h6>
+                            <ul>
+                                <li>180s (frontside/backside)</li>
+                                <li>Boardslides</li>
+                                <li>Grab introduction</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> 180, Boardslide, Box slide, Method grab</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> All-mountain board, park boots</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="skiing">
+                        <div class="training-icon">🎿</div>
+                        <h5>Skiing</h5>
+                        <p class="time-period">⏱️ 2-4 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1: Parallel</h6>
+                            <ul>
+                                <li>Parallel turns mastery</li>
+                                <li>Mogul introduction</li>
+                                <li>Steep terrain</li>
+                            </ul>
+                            <h6>Month 2: Park</h6>
+                            <ul>
+                                <li>Small jumps</li>
+                                <li>Box features</li>
+                                <li>Basic rails</li>
+                            </ul>
+                            <h6>Month 3-4: Advanced</h6>
+                            <ul>
+                                <li>360s introduction</li>
+                                <li>Off-piste basics</li>
+                                <li>Powder technique</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> 360, Box slide, Mogul line, Powder turn</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> All-mountain skis, twin tips</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="iceclimbing">
+                        <div class="training-icon">🏔️</div>
+                        <h5>Ice Climbing</h5>
+                        <p class="time-period">⏱️ 3-6 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1: Technique</h6>
+                            <ul>
+                                <li>Swing technique</li>
+                                <li>Footwork</li>
+                                <li>Belay systems</li>
+                            </ul>
+                            <h6>Month 2-3: Routes</h6>
+                            <ul>
+                                <li>WI2-3 routes</li>
+                                <li>Multi-pitch intro</li>
+                                <li>Anchor building</li>
+                            </ul>
+                            <h6>Month 4-6: Advanced</h6>
+                            <ul>
+                                <li>WI4 routes</li>
+                                <li>Mixed climbing</li>
+                                <li>Lead climbing</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Efficient swing, Route reading, Lead belay</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Ice axes, crampons, ropes, harness</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="snowmobiling">
+                        <div class="training-icon">🛷</div>
+                        <h5>Snowmobiling</h5>
+                        <p class="time-period">⏱️ 1-2 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1: Control</h6>
+                            <ul>
+                                <li>Throttle control</li>
+                                <li>Turning techniques</li>
+                                <li>Hill climbs</li>
+                            </ul>
+                            <h6>Month 2: Terrain</h6>
+                            <ul>
+                                <li>Powder riding</li>
+                                <li>Trail navigation</li>
+                                <li>Emergency recovery</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Powder turn, Hill climb, Trail lead</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Snowmobile, helmet, GPS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LAND - INTERMEDIATE -->
+            <div class="element-training land">
+                <div class="element-training-header">
+                    <span class="element-icon">🛼</span>
+                    <h4>Land Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="skateboarding">
+                        <div class="training-icon">🛹</div>
+                        <h5>Skateboarding</h5>
+                        <p class="time-period">⏱️ 3-6 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1: Ollie Mastery</h6>
+                            <ul>
+                                <li>Consistent ollies</li>
+                                <li>Ollie over obstacles</li>
+                                <li>Moving ollies</li>
+                            </ul>
+                            <h6>Month 2-3: Flip Tricks</h6>
+                            <ul>
+                                <li>Kickflip</li>
+                                <li>Heelflip</li>
+                                <li>Pop shove-it</li>
+                            </ul>
+                            <h6>Month 4-6: Park</h6>
+                            <ul>
+                                <li>Ramp riding</li>
+                                <li>Grind introduction</li>
+                                <li>Street obstacles</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Ollie, Kickflip, Heelflip, 50-50 grind</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Street deck, soft wheels, pads</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="bmx">
+                        <div class="training-icon">🚲</div>
+                        <h5>BMX</h5>
+                        <p class="time-period">⏱️ 3-6 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1: Basics</h6>
+                            <ul>
+                                <li>Bunny hops</li>
+                                <li>Manuals</li>
+                                <li>Basic jumps</li>
+                            </ul>
+                            <h6>Month 2-3: Park</h6>
+                            <ul>
+                                <li>Quarter pipes</li>
+                                <li>Spine transfers</li>
+                                <li>Tabletops</li>
+                            </ul>
+                            <h6>Month 4-6: Street</h6>
+                            <ul>
+                                <li>Grinds</li>
+                                <li>Spins (180s, 360s)</li>
+                                <li>Combo lines</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Bunny hop, 180, 360, Barspin</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> BMX bike, full-face helmet, pads</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="mtb">
+                        <div class="training-icon">🚵</div>
+                        <h5>Mountain Biking</h5>
+                        <p class="time-period">⏱️ 3-6 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1: Technical</h6>
+                            <ul>
+                                <li>Rock gardens</li>
+                                <li>Root sections</li>
+                                <li>Switchbacks</li>
+                            </ul>
+                            <h6>Month 2-3: Jumps</h6>
+                            <ul>
+                                <li>Small jumps</li>
+                                <li>Drop-offs</li>
+                                <li>Berms</li>
+                            </ul>
+                            <h6>Month 4-6: Advanced</h6>
+                            <ul>
+                                <li>Manuals</li>
+                                <li>Wheelies</li>
+                                <li>Technical descents</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Manual, Wheelie, Jump, Drop</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Full-suspension MTB, full-face helmet</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="downhill">
+                        <div class="training-icon">🛹</div>
+                        <h5>Downhill Skateboarding</h5>
+                        <p class="time-period">⏱️ 4-8 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1-2: Sliding</h6>
+                            <ul>
+                                <li>Stand-up slides</li>
+                                <li>Hands-down slides</li>
+                                <li>Speed control</li>
+                            </ul>
+                            <h6>Month 3-4: Hills</h6>
+                            <ul>
+                                <li>Steeper hills</li>
+                                <li>Slide combos</li>
+                                <li>Race lines</li>
+                            </ul>
+                            <h6>Month 5-8: Competition</h6>
+                            <ul>
+                                <li>Speed events</li>
+                                <li>Slalom</li>
+                                <li>Freeride</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Coleman slide, Pendulum, Stand-up slide</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Downhill board, leather suit, full-face helmet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AIR - INTERMEDIATE -->
+            <div class="element-training air">
+                <div class="element-training-header">
+                    <span class="element-icon">🪂</span>
+                    <h4>Air Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="paragliding">
+                        <div class="training-icon">🪂</div>
+                        <h5>Paragliding</h5>
+                        <p class="time-period">⏱️ 6-12 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1-3: Thermal Flying</h6>
+                            <ul>
+                                <li>Thermal detection</li>
+                                <li>Climbing technique</li>
+                                <li>Airspace rules</li>
+                            </ul>
+                            <h6>Month 4-6: Cross-Country</h6>
+                            <ul>
+                                <li>Navigation</li>
+                                <li>Landing out</li>
+                                <li>Weather planning</li>
+                            </ul>
+                            <h6>Month 7-12: Advanced</h6>
+                            <ul>
+                                <li>Cloud flying (legal)</li>
+                                <li>Mountain flying</li>
+                                <li>Acro basics</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Thermal climb, XC flight, Precision landing</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> EN-B wing, GPS, variometer, reserve</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="skydiving">
+                        <div class="training-icon">🪂</div>
+                        <h5>Skydiving</h5>
+                        <p class="time-period">⏱️ 6-12 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1-3: AFF Course</h6>
+                            <ul>
+                                <li>8-level progression</li>
+                                <li>Stability control</li>
+                                <li>Canopy piloting</li>
+                            </ul>
+                            <h6>Month 4-6: Solo</h6>
+                            <ul>
+                                <li>Jump numbers (25+)</li>
+                                <li>Formation skydiving</li>
+                                <li>Freefall control</li>
+                            </ul>
+                            <h6>Month 7-12: Specialization</h6>
+                            <ul>
+                                <li>Tracking</li>
+                                <li>Angle flying</li>
+                                <li>Canopy accuracy</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Box man, Tracking, Docking, Swooping</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Main + reserve chute, AAD, helmet</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="paramotoring">
+                        <div class="training-icon">🚁</div>
+                        <h5>Paramotoring</h5>
+                        <p class="time-period">⏱️ 3-6 Months</p>
+                        <div class="popup-content">
+                            <h6>Month 1-2: Ground</h6>
+                            <ul>
+                                <li>Wing handling</li>
+                                <li>Engine basics</li>
+                                <li>Safety checks</li>
+                            </ul>
+                            <h6>Month 3-4: Flight</h6>
+                            <ul>
+                                <li>Takeoff/landing</li>
+                                <li>Basic maneuvers</li>
+                                <li>Altitude control</li>
+                            </ul>
+                            <h6>Month 5-6: Distance</h6>
+                            <ul>
+                                <li>Cross-country</li>
+                                <li>Thermal use</li>
+                                <li>Navigation</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Precision landing, Thermal climb, XC nav</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Paramotor, wing, helmet, radio</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="basjumping">
+                        <div class="training-icon">🪂</div>
+                        <h5>BASE Jumping</h5>
+                        <p class="time-period">⏱️ 12+ Months (Prerequisite: 200+ skydives)</p>
+                        <div class="popup-content">
+                            <h6>Month 1-3: Mentorship</h6>
+                            <ul>
+                                <li>Find experienced mentor</li>
+                                <li>Equipment knowledge</li>
+                                <li>Site selection</li>
+                            </ul>
+                            <h6>Month 4-6: First Jumps</h6>
+                            <ul>
+                                <li>Low objects</li>
+                                <li>Exit technique</li>
+                                <li>Deployment</li>
+                            </ul>
+                            <h6>Month 7-12: Progression</h6>
+                            <ul>
+                                <li>Higher objects</li>
+                                <li>Various exits</li>
+                                <li>Wingsuit intro</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Clean exit, Quick deployment, Precision landing</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> BASE rig, helmet, appropriate clothing</p>
+                            <p class="warning-note">⚠️ EXTREME DANGER - Requires extensive skydiving experience first</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ADVANCED SECTION -->
+        <section class="training-section advanced" id="advanced" style="display: none;">
+            <div class="section-header">
+                <span class="section-icon">🌳</span>
+                <h3>Advanced Training Programs</h3>
+                <p class="section-desc">Master-level skills. High-risk tricks. Professional techniques.</p>
+            </div>
+
+            <!-- WATER - ADVANCED -->
+            <div class="element-training water">
+                <div class="element-training-header">
+                    <span class="element-icon">🌊</span>
+                    <h4>Water Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="surfing">
+                        <div class="training-icon">🏄</div>
+                        <h5>Surfing</h5>
+                        <p class="time-period">⏱️ 1-3 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1: Performance</h6>
+                            <ul>
+                                <li>Vertical surfing</li>
+                                <li>Aerial introduction</li>
+                                <li>Big wave prep</li>
+                            </ul>
+                            <h6>Year 2: Aerials</h6>
+                            <ul>
+                                <li>Frontside airs</li>
+                                <li>Backside airs</li>
+                                <li>Rotations</li>
+                            </ul>
+                            <h6>Year 3: Mastery</h6>
+                            <ul>
+                                <li>Tube riding</li>
+                                <li>Competition level</li>
+                                <li>Big waves (10ft+)</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Air reverse, Full rotation, Barrel ride, Snap</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Performance shortboard, carbon fins</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="bigwave">
+                        <div class="training-icon">🌊</div>
+                        <h5>Big Wave Surfing</h5>
+                        <p class="time-period">⏱️ 5+ Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-2: Preparation</h6>
+                            <ul>
+                                <li>Physical conditioning</li>
+                                <li>Hold-down training</li>
+                                <li>Jet ski rescue</li>
+                            </ul>
+                            <h6>Year 3-4: Medium Waves</h6>
+                            <ul>
+                                <li>15-20ft waves</li>
+                                <li>Tow-in technique</li>
+                                <li>Reef breaks</li>
+                            </ul>
+                            <h6>Year 5+: Giants</h6>
+                            <ul>
+                                <li>30ft+ waves</li>
+                                <li>Competition level</li>
+                                <li>Survival skills</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Tow-in, Drop-in, Survival, Rescue</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Gun board, inflatable vest, jet ski</p>
+                            <p class="warning-note">⚠️ LIFE THREATENING - Professional training required</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="kitesurfing">
+                        <div class="training-icon">🪁</div>
+                        <h5>Kitesurfing</h5>
+                        <p class="time-period">⏱️ 1-2 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1: Freestyle</h6>
+                            <ul>
+                                <li>Railey</li>
+                                <li>Handle passes</li>
+                                <li>Board-off tricks</li>
+                            </ul>
+                            <h6>Year 2: Wave & Big Air</h6>
+                            <ul>
+                                <li>Wave riding advanced</li>
+                                <li>Kiteloop variations</li>
+                                <li>Competition prep</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Railey, Kiteloop, Handle pass, Wave carve</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Directional board, performance kite</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="technicaldiving">
+                        <div class="training-icon">🏊‍♂️</div>
+                        <h5>Technical Diving</h5>
+                        <p class="time-period">⏱️ 2-5 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-2: Tech Certs</h6>
+                            <ul>
+                                <li>Deep diving (40-60m)</li>
+                                <li>Decompression procedures</li>
+                                <li>Multiple tanks</li>
+                            </ul>
+                            <h6>Year 3-4: Cave/Wreck</h6>
+                            <ul>
+                                <li>Cave certification</li>
+                                <li>Wreck penetration</li>
+                                <li>Rebreather use</li>
+                            </ul>
+                            <h6>Year 5+: Exploration</h6>
+                            <ul>
+                                <li>Deep caves</li>
+                                <li>Technical wrecks</li>
+                                <li>Expedition diving</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Decompression, Cave nav, Rebreather</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Multiple tanks, rebreather, DPV</p>
+                            <p class="warning-note">⚠️ HIGH RISK - Extensive training required</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SNOW - ADVANCED -->
+            <div class="element-training snow">
+                <div class="element-training-header">
+                    <span class="element-icon">🏔️</span>
+                    <h4>Snow Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="snowboarding">
+                        <div class="training-icon">🏂</div>
+                        <h5>Snowboarding</h5>
+                        <p class="time-period">⏱️ 2-5 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-2: Park Mastery</h6>
+                            <ul>
+                                <li>540s, 720s</li>
+                                <li>Rail combos</li>
+                                <li>Big jumps</li>
+                            </ul>
+                            <h6>Year 3-4: Backcountry</h6>
+                            <ul>
+                                <li>Avalanche training</li>
+                                <li>Splitboarding</li>
+                                <li>Mountain navigation</li>
+                            </ul>
+                            <h6>Year 5+: Pro Level</h6>
+                            <ul>
+                                <li>1080s+</li>
+                                <li>Competition</li>
+                                <li>Film projects</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> 720, 1080, Cork, Rail combo</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Pro board, avalanche gear, airbag</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="skiing">
+                        <div class="training-icon">🎿</div>
+                        <h5>Skiing</h5>
+                        <p class="time-period">⏱️ 2-5 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-2: Freestyle</h6>
+                            <ul>
+                                <li>720s, 900s</li>
+                                <li>Rail mastery</li>
+                                <li>Slopestyle</li>
+                            </ul>
+                            <h6>Year 3-4: Freeride</h6>
+                            <ul>
+                                <li>Cliff drops</li>
+                                <li>Powder lines</li>
+                                <li>Mountain big lines</li>
+                            </ul>
+                            <h6>Year 5+: Competition</h6>
+                            <ul>
+                                <li>X-Games level</li>
+                                <li>Film projects</li>
+                                <li>Expedition skiing</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> 900, Cork 720, Cliff drop, Powder turn</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Freeride skis, avalanche gear</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="extremeiceclimbing">
+                        <div class="training-icon">🏔️</div>
+                        <h5>Extreme Ice Climbing</h5>
+                        <p class="time-period">⏱️ 5+ Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-3: WI5-6</h6>
+                            <ul>
+                                <li>Vertical ice</li>
+                                <li>Overhangs</li>
+                                <li>Multi-pitch</li>
+                            </ul>
+                            <h6>Year 4-5: Mixed</h6>
+                            <ul>
+                                <li>M8+ routes</li>
+                                <li>Dry tooling</li>
+                                <li>Competition level</li>
+                            </ul>
+                            <h6>Year 5+: Expedition</h6>
+                            <ul>
+                                <li>Alpine routes</li>
+                                <li>High altitude</li>
+                                <li>First ascents</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> WI6 climb, M8 mixed, Alpine speed</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Technical axes, crampons, ropes</p>
+                            <p class="warning-note">⚠️ EXTREME DANGER - Professional guidance required</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="heli-skiing">
+                        <div class="training-icon">🚁</div>
+                        <h5>Heli-Skiing</h5>
+                        <p class="time-period">⏱️ 3+ Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-2: Backcountry</h6>
+                            <ul>
+                                <li>Avalanche certification</li>
+                                <li>Powder technique</li>
+                                <li>Mountain safety</li>
+                            </ul>
+                            <h6>Year 3+: Heli Access</h6>
+                            <ul>
+                                <li>Remote peaks</li>
+                                <li>Deep powder</li>
+                                <li>Guided expeditions</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Powder control, Route finding, Safety</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Powder skis, beacon, probe, shovel</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LAND - ADVANCED -->
+            <div class="element-training land">
+                <div class="element-training-header">
+                    <span class="element-icon">🛼</span>
+                    <h4>Land Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="skateboarding">
+                        <div class="training-icon">🛹</div>
+                        <h5>Skateboarding</h5>
+                        <p class="time-period">⏱️ 3-10 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-3: Street Mastery</h6>
+                            <ul>
+                                <li>360 flip</li>
+                                <li>Hard flips</li>
+                                <li>Ledge mastery</li>
+                            </ul>
+                            <h6>Year 4-7: Advanced</h6>
+                            <ul>
+                                <li>Laser flip</li>
+                                <li>Stair gaps</li>
+                                <li>Rail tricks</li>
+                            </ul>
+                            <h6>Year 8-10: Pro Level</h6>
+                            <ul>
+                                <li>Signature tricks</li>
+                                <li>Competition</li>
+                                <li>Sponsorship</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Laser flip, 360 flip, Gap jumps, Rail slide</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Pro deck, premium bearings</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="bmx">
+                        <div class="training-icon">🚲</div>
+                        <h5>BMX</h5>
+                        <p class="time-period">⏱️ 3-10 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-3: Park</h6>
+                            <ul>
+                                <li>720s</li>
+                                <li>Flairs</li>
+                                <li>Spine combos</li>
+                            </ul>
+                            <h6>Year 4-7: Street</h6>
+                            <ul>
+                                <li>Grind combos</li>
+                                <li>Gap jumps</li>
+                                <li>Technical lines</li>
+                            </ul>
+                            <h6>Year 8-10: Pro</h6>
+                            <ul>
+                                <li>X-Games tricks</li>
+                                <li>Film parts</li>
+                                <li>Competition wins</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> 720, Barspin, Flair, Grind combo</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Pro BMX, pegs, gyro</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="downhillmtb">
+                        <div class="training-icon">🚵</div>
+                        <h5>Downhill MTB</h5>
+                        <p class="time-period">⏱️ 3-8 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-3: Technical</h6>
+                            <ul>
+                                <li>Rock drops</li>
+                                <li>Root sections</li>
+                                <li>Berm mastery</li>
+                            </ul>
+                            <h6>Year 4-6: Racing</h6>
+                            <ul>
+                                <li>Competition lines</li>
+                                <li>Speed optimization</li>
+                                <li>Big mountain</li>
+                            </ul>
+                            <h6>Year 7-8: Pro</h6>
+                            <ul>
+                                <li>World Cup level</li>
+                                <li>Red Bull Rampage</li>
+                                <li>Film projects</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Backflip, Whip, 360 drop, No-hander</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> DH bike, full armor, full-face</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="freelines">
+                        <div class="training-icon">🔥</div>
+                        <h5>Freelines</h5>
+                        <p class="time-period">⏱️ 2-5 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-2: Basics</h6>
+                            <ul>
+                                <li>Consistent riding</li>
+                                <li>Turning</li>
+                                <li>Speed control</li>
+                            </ul>
+                            <h6>Year 3-4: Tricks</h6>
+                            <ul>
+                                <li>180s, 360s</li>
+                                <li>Grinds</li>
+                                <li>Jumps</li>
+                            </ul>
+                            <h6>Year 5: Mastery</h6>
+                            <ul>
+                                <li>Technical lines</li>
+                                <li>Competition</li>
+                                <li>Teaching</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> 360, Grind, Jump, Manual</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Freelines, protective gear</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AIR - ADVANCED -->
+            <div class="element-training air">
+                <div class="element-training-header">
+                    <span class="element-icon">🪂</span>
+                    <h4>Air Sports</h4>
+                </div>
+                <div class="training-grid">
+                    <div class="training-card" data-sport="acroparagliding">
+                        <div class="training-icon">🪂</div>
+                        <h5>Acro Paragliding</h5>
+                        <p class="time-period">⏱️ 3-5 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-2: Basics</h6>
+                            <ul>
+                                <li>Wingovers</li>
+                                <li>Spirals</li>
+                                <li>Helicos</li>
+                            </ul>
+                            <h6>Year 3-4: Advanced</h6>
+                            <ul>
+                                <li>Full stalls</li>
+                                <li>Infinity tumbling</li>
+                                <li>Misty flips</li>
+                            </ul>
+                            <h6>Year 5: Competition</h6>
+                            <ul>
+                                <li>Red Bull X-Alps</li>
+                                <li>Acro contests</li>
+                                <li>Show flying</li>
+                            </ul>
+                            <p class="trick-note"><strong>Tricks:</strong> Infinity tumble, Misty flip, Full stall</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Acro wing, reserve, helmet</p>
+                            <p class="warning-note">⚠️ HIGH RISK - SIV course required</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="wingsuit">
+                        <div class="training-icon">🦅</div>
+                        <h5>Wingsuit Flying</h5>
+                        <p class="time-period">⏱️ 5+ Years (Prerequisite: 500+ skydives)</p>
+                        <div class="popup-content">
+                            <h6>Year 1-2: First Flight</h6>
+                            <ul>
+                                <li>500+ skydives minimum</li>
+                                <li>Wingsuit course</li>
+                                <li>First flights</li>
+                            </ul>
+                            <h6>Year 3-4: Progression</h6>
+                            <ul>
+                                <li>Formation flying</li>
+                                <li>Tracking</li>
+                                <li>Speed control</li>
+                            </ul>
+                            <h6>Year 5+: BASE</h6>
+                            <ul>
+                                <li>Wingsuit BASE</li>
+                                <li>Proximity flying</li>
+                                <li>Expedition jumps</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Formation, Tracking, Proximity</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Wingsuit, parachute, helmet</p>
+                            <p class="warning-note">⚠️ EXTREME DANGER - 500+ skydives required minimum</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="speedflying">
+                        <div class="training-icon">🪂</div>
+                        <h5>Speed Flying</h5>
+                        <p class="time-period">⏱️ 3-5 Years</p>
+                        <div class="popup-content">
+                            <h6>Year 1-2: Foundation</h6>
+                            <ul>
+                                <li>Paragliding license</li>
+                                <li>Skiing mastery</li>
+                                <li>Speed wing control</li>
+                            </ul>
+                            <h6>Year 3-4: Mountain</h6>
+                            <ul>
+                                <li>Steep lines</li>
+                                <li>Close proximity</li>
+                                <li>Speed control</li>
+                            </ul>
+                            <h6>Year 5: Pro</h6>
+                            <ul>
+                                <li>Competition</li>
+                                <li>Film projects</li>
+                                <li>Expedition lines</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Proximity, Speed control, Line choice</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> Speed wing, skis, avalanche gear</p>
+                            <p class="warning-note">⚠️ EXTREME DANGER - Paragliding + Skiing mastery required</p>
+                        </div>
+                    </div>
+
+                    <div class="training-card" data-sport="basejumping">
+                        <div class="training-icon">🪂</div>
+                        <h5>BASE Jumping</h5>
+                        <p class="time-period">⏱️ 5+ Years (Prerequisite: 200+ skydives)</p>
+                        <div class="popup-content">
+                            <h6>Year 1-2: Mentorship</h6>
+                            <ul>
+                                <li>200+ skydives</li>
+                                <li>Find mentor</li>
+                                <li>First BASE jumps</li>
+                            </ul>
+                            <h6>Year 3-4: Progression</h6>
+                            <ul>
+                                <li>Various objects</li>
+                                <li>Exit techniques</li>
+                                <li>Deployment</li>
+                            </ul>
+                            <h6>Year 5+: Wingsuit BASE</h6>
+                            <ul>
+                                <li>Proximity flights</li>
+                                <li>Cliff jumping</li>
+                                <li>Expedition jumps</li>
+                            </ul>
+                            <p class="trick-note"><strong>Skills:</strong> Clean exit, Quick deploy, Precision</p>
+                            <p class="equipment-note"><strong>Equipment:</strong> BASE rig, helmet, appropriate clothing</p>
+                            <p class="warning-note">⚠️ EXTREME DANGER - One of world's most dangerous sports</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SAFETY DISCLAIMER -->
+        <section class="safety-disclaimer">
+            <h2>⚠️ Important Safety Notice</h2>
+            <div class="disclaimer-content">
+                <p><strong>These training timelines are estimates only.</strong> Actual progression varies by individual, conditions, instruction quality, and dedication.</p>
+                <p><strong>Always train with certified instructors.</strong> Self-teaching advanced skills can lead to serious injury or death.</p>
+                <p><strong>Listen to your body.</strong> Don't rush progression. Mastery takes time.</p>
+                <p><strong>Advanced sections require professional supervision.</strong> Many advanced skills should NEVER be attempted alone.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Safe Shred Hub. Built for the community.</p>
+    </footer>
+
+    <script>
+        // Level selector function
+        function showLevel(level) {
+            const sections = ['beginner', 'intermediate', 'advanced'];
+            
+            if (level === 'all') {
+                sections.forEach(id => {
+                    document.getElementById(id).style.display = 'block';
+                });
+            } else {
+                sections.forEach(id => {
+                    document.getElementById(id).style.display = (id === level) ? 'block' : 'none';
+                });
+            }
+        }
+    </script>
+</body>
+</html>
