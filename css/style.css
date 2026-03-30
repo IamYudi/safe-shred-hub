@@ -883,3 +883,26 @@ footer {
         gap: 10px;
     }
 }
+
+/* GitHub Link Styling */
+.github-link {
+    display: inline-block;
+    background: linear-gradient(135deg, #00ff88, #00d4ff);
+    color: #000;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin: 10px 0;
+}
+
+.github-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(0, 255, 136, 0.4);
+    background: linear-gradient(135deg, #00d4ff, #00ff88);
+}
+
+.add-location-form p {
+    margin: 10px 0;
+}
