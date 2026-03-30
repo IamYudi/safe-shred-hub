@@ -70,7 +70,9 @@
             </div>
         </section>
 
-        <section class="location-results" id="location-results"></section>
+        <section class="location-results" id="location-results">
+            <p>Loading locations...</p>
+        </section>
 
         <section class="add-location">
             <h2>📝 Know a Safe Spot?</h2>
@@ -112,7 +114,8 @@
     </footer>
 
     <script>
-        const locations = [
+        // Location Database
+        var locations = [
             {
                 id: 1,
                 name: "Covelong Beach",
@@ -285,8 +288,15 @@
             }
         ];
 
+        // Render Locations Function
         function renderLocations(filteredLocations) {
-            const resultsContainer = document.getElementById("location-results");
+            var resultsContainer = document.getElementById("location-results");
+            
+            if (!resultsContainer) {
+                console.error("Location results container not found!");
+                return;
+            }
+
             resultsContainer.innerHTML = "";
 
             if (filteredLocations.length === 0) {
@@ -294,14 +304,20 @@
                 return;
             }
 
-            filteredLocations.forEach(function(location) {
-                const locationCard = document.createElement("div");
+            for (var i = 0; i < filteredLocations.length; i++) {
+                var location = filteredLocations[i];
+                var locationCard = document.createElement("div");
                 locationCard.className = "location-card " + location.sport;
                 
-                let featuresHTML = "";
-                location.features.forEach(function(feature) {
-                    featuresHTML += "<span class='feature-tag'>" + feature + "</span>";
-                });
+                // Build features HTML
+                var featuresHTML = "";
+                for (var j = 0; j < location.features.length; j++) {
+                    featuresHTML += "<span class='feature-tag'>" + location.features[j] + "</span>";
+                }
+
+                // Build level badge
+                var levelClass = location.level;
+                var levelText = location.level.charAt(0).toUpperCase() + location.level.slice(1);
 
                 locationCard.innerHTML = 
                     "<div class='location-header'>" +
@@ -309,7 +325,7 @@
                         "<span class='safety-rating'>⭐ " + location.safetyRating + "/5</span>" +
                     "</div>" +
                     "<div class='location-sport-badge'>📍 " + location.sport.toUpperCase() + "</div>" +
-                    "<div class='location-level-badge'><span class='badge " + location.level + "'>" + location.level.toUpperCase() + "</span></div>" +
+                    "<div class='location-level-badge'><span class='badge " + levelClass + "'>" + levelText + "</span></div>" +
                     "<p class='location-description'>" + location.description + "</p>" +
                     "<div class='location-details'>" +
                         "<div class='detail-item'><span class='detail-icon'>📍</span><span>" + location.city + ", " + location.state + ", " + location.country + "</span></div>" +
@@ -320,30 +336,43 @@
                     "<div class='location-coordinates'><span class='detail-icon'>🗺️</span><span>" + location.coordinates + "</span></div>";
                 
                 resultsContainer.appendChild(locationCard);
-            });
+            }
+
+            console.log("Rendered " + filteredLocations.length + " locations");
         }
 
+        // Filter Function
         function filterLocations() {
-            const sportFilter = document.getElementById("sport-filter").value;
-            const levelFilter = document.getElementById("level-filter").value;
-            const regionFilter = document.getElementById("region-filter").value;
-            const searchInput = document.getElementById("search-input").value.toLowerCase();
+            var sportFilter = document.getElementById("sport-filter").value;
+            var levelFilter = document.getElementById("level-filter").value;
+            var regionFilter = document.getElementById("region-filter").value;
+            var searchInput = document.getElementById("search-input").value.toLowerCase();
 
-            const filtered = locations.filter(function(location) {
-                const sportMatch = sportFilter === "all" || location.sport === sportFilter;
-                const levelMatch = levelFilter === "all" || location.level === levelFilter || location.level === "all";
-                const regionMatch = regionFilter === "all" || location.region === regionFilter;
-                const searchMatch = location.name.toLowerCase().includes(searchInput) || 
-                                   location.city.toLowerCase().includes(searchInput) ||
-                                   location.state.toLowerCase().includes(searchInput);
+            console.log("Filtering - Sport:", sportFilter, "Level:", levelFilter, "Region:", regionFilter, "Search:", searchInput);
 
-                return sportMatch && levelMatch && regionMatch && searchMatch;
-            });
+            var filtered = [];
+            for (var i = 0; i < locations.length; i++) {
+                var location = locations[i];
+                
+                var sportMatch = (sportFilter === "all") || (location.sport === sportFilter);
+                var levelMatch = (levelFilter === "all") || (location.level === levelFilter) || (location.level === "all");
+                var regionMatch = (regionFilter === "all") || (location.region === regionFilter);
+                var searchMatch = location.name.toLowerCase().indexOf(searchInput) !== -1 || 
+                                 location.city.toLowerCase().indexOf(searchInput) !== -1 ||
+                                 location.state.toLowerCase().indexOf(searchInput) !== -1;
 
+                if (sportMatch && levelMatch && regionMatch && searchMatch) {
+                    filtered.push(location);
+                }
+            }
+
+            console.log("Found " + filtered.length + " matching locations");
             renderLocations(filtered);
         }
 
+        // Initialize on page load
         window.onload = function() {
+            console.log("Page loaded, initializing with " + locations.length + " locations");
             renderLocations(locations);
         };
     </script>
