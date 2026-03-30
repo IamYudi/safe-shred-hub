@@ -11,22 +11,30 @@
         <div class="container">
             <h1>🛡️ Safe Shred Hub</h1>
             <p class="tagline">Ride Smart. Stay Safe. Share Knowledge.</p>
-           <nav>
-    		<a href="index.html">Home</a>
-    		<a href="safety.html">Safety Tips</a>
-    		<a href="gear.html">Gear Gallery</a>
-	   </nav>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="safety.html">Safety Tips</a>
+                <a href="gear.html" class="active">Gear Gallery</a>
+            </nav>
         </div>
     </header>
 
     <main class="container">
-        <section class="intro">
-            <h2>🎒 Gear Gallery</h2>
-            <p>Choosing the right equipment is the first step to safe riding. Here's a breakdown by element.</p>
+        <!-- SPORT SELECTOR -->
+        <section class="sport-selector">
+            <h2>🎯 Choose Your Sport</h2>
+            <p>Select an element to explore gear and safety tips for different sports.</p>
+            <div class="element-buttons">
+                <button class="element-btn water" onclick="showSection('water')">🌊 Water</button>
+                <button class="element-btn snow" onclick="showSection('snow')">🏔️ Snow</button>
+                <button class="element-btn land" onclick="showSection('land')">🛼 Land</button>
+                <button class="element-btn air" onclick="showSection('air')">🪂 Air</button>
+                <button class="element-btn all" onclick="showSection('all')">📋 View All</button>
+            </div>
         </section>
 
-        <!-- WATER SECTION -->
-        <section class="element-section water">
+        <!-- WATER SECTION (8 Sports) -->
+        <section class="element-section water" id="water">
             <div class="element-header">
                 <span class="element-icon">🌊</span>
                 <h3>Water Sports</h3>
@@ -34,27 +42,65 @@
             <div class="gear-grid">
                 <div class="gear-item">
                     <div class="gear-icon">🏄</div>
-                    <h4>Surfboard</h4>
-                    <p><strong>Types:</strong> Longboard, Shortboard, Foamie</p>
-                    <p><strong>Safety Check:</strong> Inspect for dings, check leash attachment</p>
+                    <h4>Surfing</h4>
+                    <p><strong>Board:</strong> Longboard, Shortboard, Foamie, Fish</p>
+                    <p><strong>Safety:</strong> Leash, wax, fin check, reef boots</p>
+                    <p><strong>Protection:</strong> Wetsuit, rash guard, sunscreen</p>
                 </div>
                 <div class="gear-item">
-                    <div class="gear-icon">🦺</div>
-                    <h4>Life Vest</h4>
-                    <p><strong>Types:</strong> Impact vest, Buoyancy aid</p>
-                    <p><strong>Safety Check:</strong> Ensure proper fit, check straps</p>
+                    <div class="gear-icon">🏊</div>
+                    <h4>Swimming</h4>
+                    <p><strong>Gear:</strong> Goggles, swim cap, fins</p>
+                    <p><strong>Safety:</strong> Swim buoy, whistle, bright cap</p>
+                    <p><strong>Protection:</strong> Ear plugs, nose clip</p>
                 </div>
                 <div class="gear-item">
-                    <div class="gear-icon">👕</div>
-                    <h4>Wetsuit</h4>
-                    <p><strong>Types:</strong> Full suit, Spring suit</p>
-                    <p><strong>Safety Check:</strong> No tears, proper thickness for water temp</p>
+                    <div class="gear-icon">🚣</div>
+                    <h4>Kayaking</h4>
+                    <p><strong>Board:</strong> Sit-on-top, Sea kayak, Whitewater</p>
+                    <p><strong>Safety:</strong> PFD (life jacket), spray skirt, paddle leash</p>
+                    <p><strong>Protection:</strong> Dry suit, helmet (whitewater)</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🏄‍️</div>
+                    <h4>Windsurfing</h4>
+                    <p><strong>Gear:</strong> Board, sail, mast, boom</p>
+                    <p><strong>Safety:</strong> Harness, uphaul line, fin check</p>
+                    <p><strong>Protection:</strong> Wetsuit, impact vest, helmet</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🪁</div>
+                    <h4>Kitesurfing</h4>
+                    <p><strong>Gear:</strong> Kite, control bar, board, lines</p>
+                    <p><strong>Safety:</strong> Quick release, safety leash, knife</p>
+                    <p><strong>Protection:</strong> Impact vest, helmet, wetsuit</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🏊‍♂️</div>
+                    <h4>Diving</h4>
+                    <p><strong>Gear:</strong> Regulator, BCD, tank, fins</p>
+                    <p><strong>Safety:</strong> Dive computer, pressure gauge, SMB</p>
+                    <p><strong>Protection:</strong> Wetsuit/drysuit, mask, weights</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🚤</div>
+                    <h4>Wakeboarding</h4>
+                    <p><strong>Gear:</strong> Wakeboard, bindings, rope</p>
+                    <p><strong>Safety:</strong> Spotter on boat, kill switch</p>
+                    <p><strong>Protection:</strong> Life vest, helmet, impact shorts</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🛶</div>
+                    <h4>Stand-Up Paddleboarding</h4>
+                    <p><strong>Gear:</strong> SUP board, paddle, leash</p>
+                    <p><strong>Safety:</strong> PFD, whistle, light (dusk)</p>
+                    <p><strong>Protection:</strong> Wetsuit, sun protection, water shoes</p>
                 </div>
             </div>
         </section>
 
-        <!-- SNOW SECTION -->
-        <section class="element-section snow">
+        <!-- SNOW SECTION (8 Sports) -->
+        <section class="element-section snow" id="snow">
             <div class="element-header">
                 <span class="element-icon">🏔️</span>
                 <h3>Snow Sports</h3>
@@ -62,33 +108,65 @@
             <div class="gear-grid">
                 <div class="gear-item">
                     <div class="gear-icon">🏂</div>
-                    <h4>Snowboard</h4>
-                    <p><strong>Types:</strong> All-mountain, Freestyle, Freeride</p>
-                    <p><strong>Safety Check:</strong> Check edges, bindings, base condition</p>
+                    <h4>Snowboarding</h4>
+                    <p><strong>Board:</strong> All-mountain, Freestyle, Freeride, Splitboard</p>
+                    <p><strong>Safety:</strong> Bindings check, edge sharpness, leash</p>
+                    <p><strong>Protection:</strong> Helmet, wrist guards, back protector</p>
                 </div>
                 <div class="gear-item">
-                    <div class="gear-icon">🪖</div>
-                    <h4>Helmet</h4>
-                    <p><strong>Types:</strong> Hard shell, Soft shell</p>
-                    <p><strong>Safety Check:</strong> No cracks, straps secure, replace after impact</p>
+                    <div class="gear-icon">🎿</div>
+                    <h4>Skiing</h4>
+                    <p><strong>Gear:</strong> Skis, poles, bindings, boots</p>
+                    <p><strong>Safety:</strong> DIN setting check, brake function</p>
+                    <p><strong>Protection:</strong> Helmet, goggles, knee pads</p>
                 </div>
                 <div class="gear-item">
-                    <div class="gear-icon">🥽</div>
-                    <h4>Goggles</h4>
-                    <p><strong>Types:</strong> Low light, Bright sun</p>
-                    <p><strong>Safety Check:</strong> Anti-fog coating, proper seal</p>
+                    <div class="gear-icon">🛷</div>
+                    <h4>Sledding</h4>
+                    <p><strong>Gear:</strong> Sled, toboggan, snow tube</p>
+                    <p><strong>Safety:</strong> Clear path, no obstacles, gentle slope</p>
+                    <p><strong>Protection:</strong> Helmet, gloves, warm layers</p>
                 </div>
                 <div class="gear-item">
-                    <div class="gear-icon">🧤</div>
-                    <h4>Gloves</h4>
-                    <p><strong>Types:</strong> Insulated, Shell</p>
-                    <p><strong>Safety Check:</strong> Waterproof, wrist protection</p>
+                    <div class="gear-icon">🎿</div>
+                    <h4>Cross-Country Skiing</h4>
+                    <p><strong>Gear:</strong> Lightweight skis, poles, boots</p>
+                    <p><strong>Safety:</strong> Trail map, weather check</p>
+                    <p><strong>Protection:</strong> Layers, gloves, hat</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🏔️</div>
+                    <h4>Ice Climbing</h4>
+                    <p><strong>Gear:</strong> Ice axes, crampons, ropes</p>
+                    <p><strong>Safety:</strong> Harness, helmet, belay device</p>
+                    <p><strong>Protection:</strong> Insulated boots, gloves, layers</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🛷</div>
+                    <h4>Snowmobiling</h4>
+                    <p><strong>Gear:</strong> Snowmobile, helmet, goggles</p>
+                    <p><strong>Safety:</strong> Trail map, emergency kit, GPS</p>
+                    <p><strong>Protection:</strong> Snow suit, gloves, boots</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">⛸️</div>
+                    <h4>Ice Skating</h4>
+                    <p><strong>Gear:</strong> Skates (figure, hockey, speed)</p>
+                    <p><strong>Safety:</strong> Check ice thickness, clear surface</p>
+                    <p><strong>Protection:</strong> Helmet, knee pads, wrist guards</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🎿</div>
+                    <h4>Telemark Skiing</h4>
+                    <p><strong>Gear:</strong> Telemark skis, free-heel bindings</p>
+                    <p><strong>Safety:</strong> Binding tension, edge check</p>
+                    <p><strong>Protection:</strong> Helmet, knee pads, goggles</p>
                 </div>
             </div>
         </section>
 
-        <!-- LAND SECTION -->
-        <section class="element-section land">
+        <!-- LAND SECTION (8 Sports) -->
+        <section class="element-section land" id="land">
             <div class="element-header">
                 <span class="element-icon">🛼</span>
                 <h3>Land Sports</h3>
@@ -96,33 +174,65 @@
             <div class="gear-grid">
                 <div class="gear-item">
                     <div class="gear-icon">🛹</div>
-                    <h4>Skateboard</h4>
-                    <p><strong>Types:</strong> Street, Cruiser, Longboard</p>
-                    <p><strong>Safety Check:</strong> Tighten trucks, check wheel wear, grip tape condition</p>
+                    <h4>Skateboarding</h4>
+                    <p><strong>Board:</strong> Street, Cruiser, Longboard, Penny</p>
+                    <p><strong>Safety:</strong> Truck tightness, wheel wear, bearing check</p>
+                    <p><strong>Protection:</strong> Helmet, knee/elbow pads, wrist guards</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🚲</div>
+                    <h4>BMX</h4>
+                    <p><strong>Gear:</strong> BMX bike, pedals, chain</p>
+                    <p><strong>Safety:</strong> Brake check, tire pressure, bolt tightness</p>
+                    <p><strong>Protection:</strong> Full-face helmet, gloves, shin guards</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🚵</div>
+                    <h4>Mountain Biking</h4>
+                    <p><strong>Gear:</strong> MTB, suspension, gears</p>
+                    <p><strong>Safety:</strong> Brake pads, tire tread, chain lube</p>
+                    <p><strong>Protection:</strong> Helmet, gloves, knee pads, eyewear</p>
                 </div>
                 <div class="gear-item">
                     <div class="gear-icon">🛴</div>
-                    <h4>Ripstick</h4>
-                    <p><strong>Types:</strong> Standard, Pro</p>
-                    <p><strong>Safety Check:</strong> Pivot cups, wheel alignment</p>
+                    <h4>Scootering</h4>
+                    <p><strong>Gear:</strong> Scooter, wheels, deck</p>
+                    <p><strong>Safety:</strong> Brake function, wheel tightness</p>
+                    <p><strong>Protection:</strong> Helmet, knee/elbow pads</p>
                 </div>
                 <div class="gear-item">
-                    <div class="gear-icon">🔥</div>
-                    <h4>Freelines</h4>
-                    <p><strong>Types:</strong> Standard, Advanced</p>
-                    <p><strong>Safety Check:</strong> Bearing condition, plate tightness</p>
+                    <div class="gear-icon">🛼</div>
+                    <h4>Rollerblading</h4>
+                    <p><strong>Gear:</strong> Inline skates, wheels, bearings</p>
+                    <p><strong>Safety:</strong> Wheel wear, brake pad, frame bolts</p>
+                    <p><strong>Protection:</strong> Helmet, wrist guards, knee pads</p>
                 </div>
                 <div class="gear-item">
-                    <div class="gear-icon">🛡️</div>
-                    <h4>Protective Gear</h4>
-                    <p><strong>Types:</strong> Knee pads, Elbow pads, Wrist guards</p>
-                    <p><strong>Safety Check:</strong> Straps secure, padding intact</p>
+                    <div class="gear-icon"></div>
+                    <h4>Longboarding</h4>
+                    <p><strong>Gear:</strong> Longboard, trucks, wheels</p>
+                    <p><strong>Safety:</strong> Speed check, hill conditions</p>
+                    <p><strong>Protection:</strong> Helmet, slide gloves, pads</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🏃</div>
+                    <h4>Parkour/Free Running</h4>
+                    <p><strong>Gear:</strong> Flexible shoes, comfortable clothes</p>
+                    <p><strong>Safety:</strong> Surface check, landing zones</p>
+                    <p><strong>Protection:</strong> Wrist wraps, knee sleeves</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🛹</div>
+                    <h4>Downhill Skateboarding</h4>
+                    <p><strong>Gear:</strong> Downhill board, speed wheels</p>
+                    <p><strong>Safety:</strong> Road closure, spotters, speed control</p>
+                    <p><strong>Protection:</strong> Full-face helmet, leather suit, gloves</p>
                 </div>
             </div>
         </section>
 
-        <!-- AIR SECTION -->
-        <section class="element-section air">
+        <!-- AIR SECTION (8 Sports) -->
+        <section class="element-section air" id="air">
             <div class="element-header">
                 <span class="element-icon">🪂</span>
                 <h3>Air Sports</h3>
@@ -130,32 +240,64 @@
             <div class="gear-grid">
                 <div class="gear-item">
                     <div class="gear-icon">🪂</div>
-                    <h4>Paraglider Wing</h4>
-                    <p><strong>Types:</strong> Beginner, Intermediate, Performance</p>
-                    <p><strong>Safety Check:</strong> Line integrity, fabric tears, porosity test</p>
+                    <h4>Paragliding</h4>
+                    <p><strong>Gear:</strong> Wing, harness, reserve chute</p>
+                    <p><strong>Safety:</strong> Line check, fabric inspection, weather</p>
+                    <p><strong>Protection:</strong> Helmet, variometer, radio</p>
                 </div>
                 <div class="gear-item">
-                    <div class="gear-icon">🪑</div>
-                    <h4>Harness</h4>
-                    <p><strong>Types:</strong> Sit harness, Pod harness</p>
-                    <p><strong>Safety Check:</strong> Buckles, carabiner lock, leg straps</p>
+                    <div class="gear-icon">🪂</div>
+                    <h4>Skydiving</h4>
+                    <p><strong>Gear:</strong> Main chute, reserve, AAD</p>
+                    <p><strong>Safety:</strong> Altitude awareness, formation rules</p>
+                    <p><strong>Protection:</strong> Helmet, goggles, jumpsuit</p>
                 </div>
                 <div class="gear-item">
-                    <div class="gear-icon">🪖</div>
-                    <h4>Helmet</h4>
-                    <p><strong>Types:</strong> Open face, Full face</p>
-                    <p><strong>Safety Check:</strong> Certification label, no cracks</p>
+                    <div class="gear-icon">🎈</div>
+                    <h4>Hot Air Ballooning</h4>
+                    <p><strong>Gear:</strong> Balloon, burner, basket</p>
+                    <p><strong>Safety:</strong> Weather check, fuel levels, landing zone</p>
+                    <p><strong>Protection:</strong> Gloves, boots, fire-resistant clothing</p>
                 </div>
                 <div class="gear-item">
-                    <div class="gear-icon">📻</div>
-                    <h4>Radio/Comms</h4>
-                    <p><strong>Types:</strong> Two-way radio, Phone</p>
-                    <p><strong>Safety Check:</strong> Battery charged, emergency contacts</p>
+                    <div class="gear-icon">🪁</div>
+                    <h4>Hang Gliding</h4>
+                    <p><strong>Gear:</strong> Glider, harness, reserve</p>
+                    <p><strong>Safety:</strong> Pre-flight check, wind conditions</p>
+                    <p><strong>Protection:</strong> Helmet, variometer, GPS</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🚁</div>
+                    <h4>Paramotoring</h4>
+                    <p><strong>Gear:</strong> Paramotor, wing, fuel</p>
+                    <p><strong>Safety:</strong> Engine check, propeller inspection</p>
+                    <p><strong>Protection:</strong> Helmet, ear protection, gloves</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🪂</div>
+                    <h4>BASE Jumping</h4>
+                    <p><strong>Gear:</strong> BASE rig, reserve, helmet</p>
+                    <p><strong>Safety:</strong> Exit point, wind, landing zone</p>
+                    <p><strong>Protection:</strong> Full-body suit, boots</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon">🪁</div>
+                    <h4>Kite Buggying</h4>
+                    <p><strong>Gear:</strong> Buggy, kite, lines</p>
+                    <p><strong>Safety:</strong> Open space, wind check, quick release</p>
+                    <p><strong>Protection:</strong> Helmet, goggles, gloves</p>
+                </div>
+                <div class="gear-item">
+                    <div class="gear-icon"></div>
+                    <h4>Zip-lining</h4>
+                    <p><strong>Gear:</strong> Harness, trolley, helmet</p>
+                    <p><strong>Safety:</strong> Cable tension, brake system, anchor check</p>
+                    <p><strong>Protection:</strong> Gloves, closed-toe shoes</p>
                 </div>
             </div>
         </section>
 
-        <!-- GENERAL SAFETY -->
+        <!-- UNIVERSAL SAFETY -->
         <section class="general-safety">
             <h2>⚠️ Universal Safety Rules</h2>
             <div class="rules-list">
@@ -179,6 +321,18 @@
                     <span class="rule-number">5</span>
                     <p><strong>Learn from certified instructors</strong> - Proper setup prevents accidents.</p>
                 </div>
+                <div class="rule">
+                    <span class="rule-number">6</span>
+                    <p><strong>Never ride alone in remote areas</strong> - Always have a buddy or tell someone your plans.</p>
+                </div>
+                <div class="rule">
+                    <span class="rule-number">7</span>
+                    <p><strong>Check weather conditions</strong> - Wind, temperature, and visibility matter.</p>
+                </div>
+                <div class="rule">
+                    <span class="rule-number">8</span>
+                    <p><strong>Know your limits</strong> - Progression takes time. Don't rush.</p>
+                </div>
             </div>
         </section>
     </main>
@@ -186,5 +340,21 @@
     <footer>
         <p>&copy; 2026 Safe Shred Hub. Built for the community.</p>
     </footer>
+
+    <script>
+        function showSection(element) {
+            const sections = ['water', 'snow', 'land', 'air'];
+            
+            if (element === 'all') {
+                sections.forEach(id => {
+                    document.getElementById(id).style.display = 'block';
+                });
+            } else {
+                sections.forEach(id => {
+                    document.getElementById(id).style.display = (id === element) ? 'block' : 'none';
+                });
+            }
+        }
+    </script>
 </body>
 </html>
