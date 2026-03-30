@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location Finder | Safe Shred Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🛡️ Safe Shred Hub</h1>
+            <p class="tagline">Ride Smart. Stay Safe. Share Knowledge.</p>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="safety.html">Safety Tips</a>
+                <a href="gear.html">Gear Gallery</a>
+                <a href="training.html">Training</a>
+                <a href="locations.html" class="active">Locations</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="location-search">
+            <h2>📍 Find Training Locations Near You</h2>
+            <p>Search for safe, beginner-friendly spots for your sport.</p>
+            
+            <div class="search-filters">
+                <div class="filter-group">
+                    <label for="sport-filter">Sport:</label>
+                    <select id="sport-filter" onchange="filterLocations()">
+                        <option value="all">All Sports</option>
+                        <option value="surfing">Surfing</option>
+                        <option value="snowboarding">Snowboarding</option>
+                        <option value="skateboarding">Skateboarding</option>
+                        <option value="paragliding">Paragliding</option>
+                        <option value="kitesurfing">Kitesurfing</option>
+                        <option value="skiing">Skiing</option>
+                        <option value="mtb">Mountain Biking</option>
+                        <option value="diving">Diving</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="level-filter">Level:</label>
+                    <select id="level-filter" onchange="filterLocations()">
+                        <option value="all">All Levels</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="region-filter">Region:</label>
+                    <select id="region-filter" onchange="filterLocations()">
+                        <option value="all">All Regions</option>
+                        <option value="north">North India</option>
+                        <option value="south">South India</option>
+                        <option value="east">East India</option>
+                        <option value="west">West India</option>
+                        <option value="international">International</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <input type="text" id="search-input" placeholder="Search by city or name..." onkeyup="filterLocations()">
+                </div>
+            </div>
+        </section>
+
+        <section class="location-results" id="location-results"></section>
+
+        <section class="add-location">
+            <h2>📝 Know a Safe Spot?</h2>
+            <p>Help the community by suggesting a training location.</p>
+            <div class="add-location-form">
+                <p><strong>Email us at:</strong> <a href="mailto:safe@shredhub.com">safe@shredhub.com</a></p>
+            </div>
+        </section>
+
+        <section class="location-safety">
+            <h2>⚠️ Location Safety Checklist</h2>
+            <div class="safety-grid">
+                <div class="safety-tip">
+                    <span class="safety-icon">✅</span>
+                    <h4>Research First</h4>
+                    <p>Check reviews, conditions, and local regulations before visiting.</p>
+                </div>
+                <div class="safety-tip">
+                    <span class="safety-icon">✅</span>
+                    <h4>Visit During Off-Peak</h4>
+                    <p>Scout the location when it is less crowded to assess safety.</p>
+                </div>
+                <div class="safety-tip">
+                    <span class="safety-icon">✅</span>
+                    <h4>Check Conditions</h4>
+                    <p>Weather, water, snow, or terrain can change rapidly.</p>
+                </div>
+                <div class="safety-tip">
+                    <span class="safety-icon">✅</span>
+                    <h4>Go With Others</h4>
+                    <p>Never train alone at unfamiliar locations.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Safe Shred Hub. Built for the community.</p>
+    </footer>
+
+    <script>
+        const locations = [
+            {
+                id: 1,
+                name: "Covelong Beach",
+                sport: "surfing",
+                level: "beginner",
+                region: "south",
+                city: "Chennai",
+                state: "Tamil Nadu",
+                country: "India",
+                safetyRating: 4.5,
+                description: "Popular beginner surf spot with consistent small waves and surf schools.",
+                features: ["Surf schools", "Equipment rental", "Lifeguards", "Parking"],
+                bestSeason: "October - March",
+                contact: "Covelong Point Surf School",
+                phone: "+91-XXXXXXXXXX",
+                coordinates: "12.7969 N, 80.2425 E"
+            },
+            {
+                id: 2,
+                name: "Gokarna Beach",
+                sport: "surfing",
+                level: "beginner",
+                region: "south",
+                city: "Gokarna",
+                state: "Karnataka",
+                country: "India",
+                safetyRating: 4.0,
+                description: "Relaxed beach town with gentle waves perfect for learning.",
+                features: ["Surf camps", "Equipment rental", "Accommodation", "Food"],
+                bestSeason: "November - February",
+                contact: "Gokarna Surf",
+                phone: "+91-XXXXXXXXXX",
+                coordinates: "14.5469 N, 74.3139 E"
+            },
+            {
+                id: 3,
+                name: "Gulmarg",
+                sport: "snowboarding",
+                level: "all",
+                region: "north",
+                city: "Gulmarg",
+                state: "Jammu and Kashmir",
+                country: "India",
+                safetyRating: 4.6,
+                description: "Premier ski destination with slopes for all levels and certified instructors.",
+                features: ["Ski school", "Equipment rental", "Gondola", "Accommodation"],
+                bestSeason: "December - March",
+                contact: "IISM Gulmarg",
+                phone: "+91-XXXXXXXXXX",
+                coordinates: "34.0487 N, 74.3808 E"
+            },
+            {
+                id: 4,
+                name: "Solang Valley",
+                sport: "snowboarding",
+                level: "beginner",
+                region: "north",
+                city: "Manali",
+                state: "Himachal Pradesh",
+                country: "India",
+                safetyRating: 4.0,
+                description: "Beginner-friendly slopes with stunning mountain views.",
+                features: ["Ski school", "Equipment rental", "Food stalls", "Parking"],
+                bestSeason: "December - February",
+                contact: "Himachal Tourism",
+                phone: "+91-XXXXXXXXXX",
+                coordinates: "32.2927 N, 77.1519 E"
+            },
+            {
+                id: 5,
+                name: "Bir Billing",
+                sport: "paragliding",
+                level: "all",
+                region: "north",
+                city: "Bir",
+                state: "Himachal Pradesh",
+                country: "India",
+                safetyRating: 4.7,
+                description: "World second-highest paragliding site with tandem and solo options.",
+                features: ["Tandem flights", "Training courses", "Accommodation", "Competition site"],
+                bestSeason: "March - June, September - November",
+                contact: "Himachal Paragliding",
+                phone: "+91-XXXXXXXXXX",
+                coordinates: "32.2432 N, 76.7173 E"
+            },
+            {
+                id: 6,
+                name: "Kamshet",
+                sport: "paragliding",
+                level: "beginner",
+                region: "west",
+                city: "Kamshet",
+                state: "Maharashtra",
+                country: "India",
+                safetyRating: 4.5,
+                description: "Popular training destination with calm conditions for beginners.",
+                features: ["Training schools", "Tandem flights", "Accommodation", "Equipment rental"],
+                bestSeason: "October - May",
+                contact: "Kamshet Paragliding",
+                phone: "+91-XXXXXXXXXX",
+                coordinates: "18.7436 N, 73.4536 E"
+            },
+            {
+                id: 7,
+                name: "Skatepark Delhi",
+                sport: "skateboarding",
+                level: "beginner",
+                region: "north",
+                city: "New Delhi",
+                state: "Delhi",
+                country: "India",
+                safetyRating: 4.2,
+                description: "Urban skatepark with ramps and rails for beginners.",
+                features: ["Ramps", "Rails", "Equipment rental", "Coaching"],
+                bestSeason: "October - March",
+                contact: "Delhi Skateboarding",
+                phone: "+91-XXXXXXXXXX",
+                coordinates: "28.6139 N, 77.2090 E"
+            },
+            {
+                id: 8,
+                name: "Mumbai Skate Collective",
+                sport: "skateboarding",
+                level: "intermediate",
+                region: "west",
+                city: "Mumbai",
+                state: "Maharashtra",
+                country: "India",
+                safetyRating: 4.3,
+                description: "Community-driven skate space with regular sessions.",
+                features: ["Street course", "Community", "Events", "Workshops"],
+                bestSeason: "November - February",
+                contact: "Mumbai Skate Collective",
+                phone: "+91-XXXXXXXXXX",
+                coordinates: "19.0760 N, 72.8777 E"
+            },
+            {
+                id: 9,
+                name: "Havelock Island",
+                sport: "diving",
+                level: "all",
+                region: "east",
+                city: "Havelock",
+                state: "Andaman and Nicobar",
+                country: "India",
+                safetyRating: 4.8,
+                description: "Crystal clear waters with vibrant coral reefs for all levels.",
+                features: ["Dive centers", "Equipment rental", "Accommodation", "PADI certified"],
+                bestSeason: "November - May",
+                contact: "Andaman Dive",
+                phone: "+91-XXXXXXXXXX",
+                coordinates: "12.0333 N, 92.9667 E"
+            },
+            {
+                id: 10,
+                name: "Manali Trails",
+                sport: "mtb",
+                level: "intermediate",
+                region: "north",
+                city: "Manali",
+                state: "Himachal Pradesh",
+                country: "India",
+                safetyRating: 4.4,
+                description: "Mountain trails with varying difficulty and stunning views.",
+                features: ["Trail maps", "Bike rental", "Guides", "Accommodation"],
+                bestSeason: "April - October",
+                contact: "Manali MTB",
+                phone: "+91-XXXXXXXXXX",
+                coordinates: "32.2432 N, 77.1892 E"
+            }
+        ];
+
+        function renderLocations(filteredLocations) {
+            const resultsContainer = document.getElementById("location-results");
+            resultsContainer.innerHTML = "";
+
+            if (filteredLocations.length === 0) {
+                resultsContainer.innerHTML = "<div class='no-results'><h3>No locations found</h3><p>Try adjusting your filters or search terms.</p></div>";
+                return;
+            }
+
+            filteredLocations.forEach(function(location) {
+                const locationCard = document.createElement("div");
+                locationCard.className = "location-card " + location.sport;
+                
+                let featuresHTML = "";
+                location.features.forEach(function(feature) {
+                    featuresHTML += "<span class='feature-tag'>" + feature + "</span>";
+                });
+
+                locationCard.innerHTML = 
+                    "<div class='location-header'>" +
+                        "<h3>" + location.name + "</h3>" +
+                        "<span class='safety-rating'>⭐ " + location.safetyRating + "/5</span>" +
+                    "</div>" +
+                    "<div class='location-sport-badge'>📍 " + location.sport.toUpperCase() + "</div>" +
+                    "<div class='location-level-badge'><span class='badge " + location.level + "'>" + location.level.toUpperCase() + "</span></div>" +
+                    "<p class='location-description'>" + location.description + "</p>" +
+                    "<div class='location-details'>" +
+                        "<div class='detail-item'><span class='detail-icon'>📍</span><span>" + location.city + ", " + location.state + ", " + location.country + "</span></div>" +
+                        "<div class='detail-item'><span class='detail-icon'>📅</span><span>Best: " + location.bestSeason + "</span></div>" +
+                        "<div class='detail-item'><span class='detail-icon'>📞</span><span>" + location.contact + "</span></div>" +
+                    "</div>" +
+                    "<div class='location-features'><h4>Features:</h4><div class='feature-tags'>" + featuresHTML + "</div></div>" +
+                    "<div class='location-coordinates'><span class='detail-icon'>🗺️</span><span>" + location.coordinates + "</span></div>";
+                
+                resultsContainer.appendChild(locationCard);
+            });
+        }
+
+        function filterLocations() {
+            const sportFilter = document.getElementById("sport-filter").value;
+            const levelFilter = document.getElementById("level-filter").value;
+            const regionFilter = document.getElementById("region-filter").value;
+            const searchInput = document.getElementById("search-input").value.toLowerCase();
+
+            const filtered = locations.filter(function(location) {
+                const sportMatch = sportFilter === "all" || location.sport === sportFilter;
+                const levelMatch = levelFilter === "all" || location.level === levelFilter || location.level === "all";
+                const regionMatch = regionFilter === "all" || location.region === regionFilter;
+                const searchMatch = location.name.toLowerCase().includes(searchInput) || 
+                                   location.city.toLowerCase().includes(searchInput) ||
+                                   location.state.toLowerCase().includes(searchInput);
+
+                return sportMatch && levelMatch && regionMatch && searchMatch;
+            });
+
+            renderLocations(filtered);
+        }
+
+        window.onload = function() {
+            renderLocations(locations);
+        };
+    </script>
+</body>
+</html>
